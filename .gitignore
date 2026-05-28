@@ -1,0 +1,18 @@
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+
+# Database directory files (exclude generated sqlite DB)
+data/*.db
+
+# Caching directories (e.g. HuggingFace Hub caches or system caches)
+.cache/
+.pytest_cache/
